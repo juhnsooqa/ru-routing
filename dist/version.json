@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-25T11:21:19Z",
+  "built_at": "2026-12-27T10:58:23Z",
   "repo": "juhnsooqa/ru-routing",
   "domains_direct": 1425,
   "domains_blocked": 914,
   "files": {
-    "ru-routing-geosite.dat": "270c247b753428f267e16ea106a527bf75ec0754f3a2a7ccc2e8b8bca6c3630a",
-    "ru-routing-geoip.dat": "b13acb9dc97c060cbded0dfdebdd73567aee7def6754b04e4240b98c2ea8c2d3",
+    "ru-routing-geosite.dat": "4dcf2621f7e6d112a9ae202d3162dc3c8ef713e5ad50922b4883ef2971626fe3",
+    "ru-routing-geoip.dat": "5596b1b63b2b7e81fd61ef94c661c5e9e1a9f568c566065a2404635066f4541a",
     "incy-routing.json": "768802d5c1b1288104624168f46747ca5220c90146311481f1e9e6914bf818db",
     "happ-profile.json": "13837da0eca5d9a0c4afa61bd18ef861c5124755a3db111c106f45e3f8952735"
   }
