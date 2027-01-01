@@ -1407,6 +1407,7 @@
     {
       "type": "field",
       "domain": [
+        "domain:alfa.fp.f6.security",
         "domain:alfa.me",
         "domain:alfabank.sale",
         "domain:alfadirect.ru",
@@ -1483,6 +1484,7 @@
         "domain:vtb-direct.com",
         "domain:vtb-grants.fut.ru",
         "domain:vtb.com",
+        "domain:vtb.fp.f6.security",
         "domain:vtbbo.ru",
         "domain:vtbglobalperspectives.com",
         "domain:xn--90ab2c.xn--p1ai",
